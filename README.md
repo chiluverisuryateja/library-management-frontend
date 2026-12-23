@@ -1,4 +1,4 @@
-# Athenaeum — Library Management React Frontend
+# Library Management React Frontend
 
 A clean, responsive React + Vite frontend integrated directly with the live Django REST Framework backend on Render:
 

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
-import { AlertCircle, BookOpen, CheckCircle2, Library, ShieldCheck } from "lucide-react";
+import { AlertCircle, Library } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
 
@@ -48,45 +48,26 @@ export function LoginPage() {
           </div>
           <div>
             <div className="brand-title" style={{ color: "#fff", fontSize: "1.4rem" }}>
-              Athenaeum
+              Library
             </div>
             <div className="brand-subtitle" style={{ color: "rgba(255,255,255,0.65)" }}>
-              Library Management System
+              Management System
             </div>
           </div>
         </div>
 
         <div className="auth-hero-content">
-          <h1 className="auth-hero-title">Discover, borrow, and manage your library seamlessly.</h1>
-          <p className="auth-hero-text">
-            A modern digital catalog backed by Django REST Framework and Supabase PostgreSQL —
-            built for readers and library administrators alike.
-          </p>
-          <div className="auth-features">
-            <div className="auth-feature">
-              <BookOpen size={18} color="#fbbf24" />
-              <span>Instant search across title, author, and ISBN</span>
-            </div>
-            <div className="auth-feature">
-              <CheckCircle2 size={18} color="#fbbf24" />
-              <span>Atomic borrow &amp; return tracking with live availability</span>
-            </div>
-            <div className="auth-feature">
-              <ShieldCheck size={18} color="#fbbf24" />
-              <span>Role-based admin dashboard for catalog &amp; users</span>
-            </div>
-          </div>
+          <h1 className="auth-hero-title">Your digital library.</h1>
+          <p className="auth-hero-text">Search, borrow, and track books effortlessly.</p>
         </div>
 
-        <div className="auth-hero-footer">
-          Powered by React &middot; Django REST Framework &middot; Supabase PostgreSQL
-        </div>
+        <div className="auth-hero-footer">Library Management System</div>
       </section>
 
       <section className="auth-form-side">
         <div className="auth-card">
           <h2 className="auth-card-title">Sign in</h2>
-          <p className="auth-card-subtitle">Enter your credentials to access the library catalog.</p>
+          <p className="auth-card-subtitle">Access your account.</p>
 
           <form className="form-stack" onSubmit={handleSubmit}>
             {error && (
@@ -104,7 +85,7 @@ export function LoginPage() {
                 id="login-username"
                 type="text"
                 className="form-input"
-                placeholder="Enter your username"
+                placeholder="Username"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 autoComplete="username"
@@ -121,7 +102,7 @@ export function LoginPage() {
                 id="login-password"
                 type="password"
                 className="form-input"
-                placeholder="Enter your password"
+                placeholder="Password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 autoComplete="current-password"
@@ -135,7 +116,7 @@ export function LoginPage() {
           </form>
 
           <p className="auth-footer-text">
-            New to Athenaeum?{" "}
+            New here?{" "}
             <Link to="/register" className="auth-link">
               Create an account
             </Link>

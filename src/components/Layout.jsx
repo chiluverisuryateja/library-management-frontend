@@ -43,8 +43,8 @@ export function Layout() {
             <Library size={22} />
           </div>
           <div style={{ flex: 1 }}>
-            <div className="brand-title">Athenaeum</div>
-            <div className="brand-subtitle">Library System</div>
+            <div className="brand-title">Library</div>
+            <div className="brand-subtitle">Management System</div>
           </div>
           {sidebarOpen && (
             <button
@@ -115,7 +115,7 @@ export function Layout() {
           </button>
           <div className="mobile-brand">
             <Library size={19} color="var(--primary)" />
-            <span>Athenaeum</span>
+            <span>Library</span>
           </div>
           <div className="avatar" style={{ width: 32, height: 32, fontSize: "0.75rem" }}>
             {getInitials(user?.username)}

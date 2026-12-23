@@ -41,7 +41,7 @@ export function RegisterPage() {
     try {
       await register(trimmedUsername, password);
       await login(trimmedUsername, password);
-      toast.success("Account created! Welcome to Athenaeum.");
+      toast.success("Account created! Welcome to Library.");
       navigate("/", { replace: true });
     } catch (err) {
       setError(err.message || "Could not create account.");
@@ -62,10 +62,10 @@ export function RegisterPage() {
           </div>
           <div>
             <div className="brand-title" style={{ color: "#fff", fontSize: "1.4rem" }}>
-              Athenaeum
+              Library
             </div>
             <div className="brand-subtitle" style={{ color: "rgba(255,255,255,0.65)" }}>
-              Library Management System
+              Management System
             </div>
           </div>
         </div>

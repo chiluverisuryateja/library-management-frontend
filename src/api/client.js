@@ -1,4 +1,4 @@
-const TOKEN_STORAGE_KEY = "athenaeum_auth_token";
+const TOKEN_STORAGE_KEY = "library_auth_token";
 const DEFAULT_API_BASE_URL = "https://chiluverisuryateja-library-management.onrender.com";
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || DEFAULT_API_BASE_URL).replace(
   /\/+$/,
